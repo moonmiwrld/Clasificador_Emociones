@@ -1,4 +1,8 @@
-import gradio as gr
+import pickle
+import json
+
+# 3. Generar la aplicación app.py utilizando Gradio (con créditos actualizados)
+app_code = """import gradio as gr
 import pickle
 import json
 
@@ -35,10 +39,16 @@ demo = gr.Interface(
     inputs=gr.Textbox(lines=3, placeholder="Escribe un tweet aquí para analizar su emoción...", label="Texto de Entrada"),
     outputs=gr.JSON(label="Análisis de Emoción"),
     title=metadata['nombre_modelo'],
-    description=f"Esta app predice una de las siguientes emociones: {', '.join(metadata['clases_soportadas'])}.\n\n" 
-                f"Algoritmo: {metadata['algoritmo']}. Accuracy del modelo: {metadata['metricas_globales']['accuracy']}\n\n" 
+    description=f"Esta app predice una de las siguientes emociones: {', '.join(metadata['clases_soportadas'])}.\\n\\n" 
+                f"Algoritmo: {metadata['algoritmo']}. Accuracy del modelo: {metadata['metricas_globales']['accuracy']}\\n\\n" 
                 f"**Creado por: Luna Dubon**"
 )
 
 if __name__ == '__main__':
     demo.launch()
+"""
+
+with open('app.py', 'w', encoding='utf-8') as f:
+    f.write(app_code)
+
+print("¡Archivo 'app.py' actualizado exitosamente con créditos para Luna Dubon!")
