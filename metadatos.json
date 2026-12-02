@@ -1,0 +1,21 @@
+{
+    "nombre_modelo": "Clasificador de Emociones en Tweets",
+    "algoritmo": "Multinomial Naive Bayes",
+    "vectorizador": "TF-IDF Vectorizer (max_features=1000, stop_words='english')",
+    "clases_soportadas": [
+        "anger",
+        "anticipation",
+        "disgust",
+        "fear",
+        "joy",
+        "optimism",
+        "sadness",
+        "surprise"
+    ],
+    "metricas_globales": {
+        "accuracy": 0.56,
+        "macro_avg_f1": 0.31,
+        "weighted_avg_f1": 0.51
+    },
+    "descripcion": "Modelo para categorizar emociones de tweets en base al texto, entrenado con un set de datos desbalanceado."
+}
